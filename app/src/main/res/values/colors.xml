@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#000000</color>
+    <color name="tile_bg">#0D0D0F</color>
+    <color name="tile_bg_focused">#141418</color>
+    <color name="tile_border">#14FFFFFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8A8A93</color>
+    <color name="accent_white">#FFFFFF</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kuro TV Launcher</string>
+    <string name="a11y_label">Kuro TV Launcher HOME-Taste</string>
+    <string name="a11y_desc">Fängt die HOME-Taste ab und überlagert System-Launcher zuverlässig mit dem Kuro TV Launcher.</string>
+</resources>

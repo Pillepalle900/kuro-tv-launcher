@@ -1,0 +1,33 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'com.kurotv.launcher'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId "com.kurotv.launcher"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 1
+        versionName = "1.2.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+            signingConfig = signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError = false
+        checkReleaseBuilds = false
+    }
+}
