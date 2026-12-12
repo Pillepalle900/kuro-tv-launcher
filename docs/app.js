@@ -80,26 +80,27 @@
     }
   }
 
-  function setupGalleryTabs() {
+  function setupPreviewTabs() {
     var previewImg = document.getElementById("tv-preview-img");
+    var captionEl = document.getElementById("tv-preview-caption");
     if (!previewImg) return;
-    var galleryButtons = document.querySelectorAll("[data-preview-src]");
-    for (var i = 0; i < galleryButtons.length; i++) {
-      galleryButtons[i].addEventListener("click", function (event) {
+    var buttons = document.querySelectorAll("[data-preview-src]");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener("click", function (event) {
         var btn = event.currentTarget;
         var src = btn.getAttribute("data-preview-src");
         var alt = btn.getAttribute("data-preview-alt");
+        var caption = btn.getAttribute("data-preview-caption");
         if (!src || !ALLOWED_IMAGES[src]) return;
 
         previewImg.setAttribute("src", src);
-        if (alt) {
-          previewImg.setAttribute("alt", alt);
-        }
+        if (alt) previewImg.setAttribute("alt", alt);
+        if (captionEl && caption) captionEl.textContent = caption;
 
-        for (var j = 0; j < galleryButtons.length; j++) {
-          var active = galleryButtons[j] === btn;
-          galleryButtons[j].classList.toggle("is-active", active);
-          galleryButtons[j].setAttribute("aria-selected", active ? "true" : "false");
+        for (var j = 0; j < buttons.length; j++) {
+          var active = buttons[j] === btn;
+          buttons[j].classList.toggle("is-active", active);
+          buttons[j].setAttribute("aria-selected", active ? "true" : "false");
         }
       });
     }
@@ -108,6 +109,6 @@
   document.addEventListener("DOMContentLoaded", function () {
     setupCopyButtons();
     setupTutorialTabs();
-    setupGalleryTabs();
+    setupPreviewTabs();
   });
 })();

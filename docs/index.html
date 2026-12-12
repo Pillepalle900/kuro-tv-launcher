@@ -6,214 +6,182 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none';">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <title>Kuro TV Launcher – Minimalistischer OLED-Launcher für Android TV &amp; Google TV</title>
-  <meta name="description" content="Kuro TV Launcher: Ultra-cleaner, werbefreier Android TV &amp; Google TV Launcher im OLED-Schwarz-Design mit schwebendem Glas-Dock und voller Fernbedienungs-Steuerung.">
+  <title>Kuro TV Launcher – OLED-Launcher für Android TV</title>
+  <meta name="description" content="Schlanker OLED-Launcher für Android TV und Google TV ab Version 7.0. Zentrierte Uhr, schwebendes Dock, direkte HDMI-Wahl und keine Werbung.">
   <link rel="icon" type="image/svg+xml" href="assets/kuro-icon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <div class="brand">
-        <img src="assets/kuro-icon.svg" alt="Kuro TV Launcher Icon" class="brand-icon" width="36" height="36">
+      <a href="#" class="brand">
+        <img src="assets/kuro-icon.svg" alt="Kuro TV Launcher" class="brand-icon" width="24" height="24">
         <span class="brand-name">Kuro TV Launcher</span>
-      </div>
-      <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#galerie">Ansichten</a>
-        <a href="#anleitung">Anleitung</a>
-        <a href="#features">Features</a>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="#installation">Installation</a>
         <a href="#faq">FAQ</a>
-        <a href="https://github.com/Pillepalle900/kuro-tv-launcher" target="_blank" rel="noopener noreferrer nofollow" class="nav-github">GitHub</a>
+        <a href="https://github.com/Pillepalle900/kuro-tv-launcher" target="_blank" rel="noopener noreferrer nofollow">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero container">
-      <div class="hero-badge-row">
-        <span class="pill">Android TV &amp; Google TV 7.0+</span>
-        <span class="pill">Version 1.2.0</span>
-        <span class="pill">0 % Werbung · 0 % Tracking</span>
-      </div>
-      <h1>Reines OLED-Schwarz.<br>Null Ablenkung.</h1>
-      <p class="hero-subtitle">
-        Ein extrem schlanker, serienmäßig wirkender Launcher für Android TV und Google TV.
-        Zentrierte Lockscreen-Uhr, schwebendes Glas-Dock mit Squircle-Icons, direkte HDMI-Steuerung
-        und volle D-Pad-Bedienung – ohne Werbung, Empfehlungen oder Telemetrie.
-      </p>
+      <div class="hero-copy">
+        <p class="meta-line">Android TV &amp; Google TV 7.0+ · v1.2.0 · 677 KB</p>
+        <h1>Ein Startbildschirm für OLED-Fernseher</h1>
+        <p class="hero-subtitle">
+          Uhrzeit, ein schwebendes Dock und schneller Zugriff auf HDMI 1–4. Keine Werbung, keine Empfehlungen, keine Telemetrie.
+        </p>
 
-      <div class="cta-group">
-        <a class="btn-primary" href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/KuroTVLauncher-1.2.0.apk" target="_blank" rel="noopener noreferrer nofollow">
-          Kuro TV Launcher herunterladen (.apk)
-        </a>
-        <a class="btn-secondary" href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer nofollow">
-          Release v1.2.0 &amp; Quellcode
-        </a>
-      </div>
-
-      <div class="checksum-box" aria-label="SHA-256 Prüfsumme">
-        <div class="checksum-header">
-          <span class="checksum-label">SHA-256 Prüfsumme (KuroTVLauncher-1.2.0.apk)</span>
-          <a href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer nofollow" class="checksum-link">SHA256SUMS.txt</a>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/KuroTVLauncher-1.2.0.apk" target="_blank" rel="noopener noreferrer nofollow">
+            APK herunterladen
+          </a>
+          <a class="btn-secondary" href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer nofollow">
+            Release-Details
+          </a>
         </div>
-        <div class="checksum-row">
-          <code id="sha256-value" class="checksum-code">1704f16c356a46ebd6feda41797520d15f3d627770867d82f762944c3b0ec3a8</code>
-          <button type="button" class="copy-btn" data-copy-target="sha256-value">Kopieren</button>
+
+        <div class="checksum-block" aria-label="SHA-256 Prüfsumme">
+          <div class="checksum-top">
+            <span>SHA-256 · KuroTVLauncher-1.2.0.apk</span>
+            <a href="https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer nofollow">SHA256SUMS.txt</a>
+          </div>
+          <div class="checksum-bar">
+            <code id="sha256-value">1704f16c356a46ebd6feda41797520d15f3d627770867d82f762944c3b0ec3a8</code>
+            <button type="button" class="copy-btn" data-copy-target="sha256-value">Kopieren</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="tv-frame">
+          <img id="tv-preview-img" src="assets/home-dock.png" alt="Kuro TV Launcher Startbildschirm mit zentrierter Uhr und schwebendem Dock" width="1920" height="1080">
+        </div>
+        <div class="preview-controls">
+          <div class="segmented" role="tablist" aria-label="Ansichten">
+            <button type="button" class="seg-btn is-active" data-preview-src="assets/home-dock.png" data-preview-alt="Kuro TV Launcher Startbildschirm mit zentrierter Uhr und schwebendem Dock" data-preview-caption="Zentrierte Uhr auf #000000 OLED-Schwarz, unten das Dock mit App-Auswahl" role="tab" aria-selected="true">Startbildschirm</button>
+            <button type="button" class="seg-btn" data-preview-src="assets/quick-menu.png" data-preview-alt="Kuro TV Launcher Quick-Menü für HDMI 1 bis 4, Bild, Ton, Bluetooth und Standby" data-preview-caption="D-Pad Hoch öffnet HDMI 1–4, Bild- und Toneinstellungen, Bluetooth und Standby" role="tab" aria-selected="false">Quick-Menü</button>
+            <button type="button" class="seg-btn" data-preview-src="assets/settings.png" data-preview-alt="Kuro TV Launcher Einstellungsmenü per Fernbedienung bedienbar" data-preview-caption="Dock-Apps, Icon-Größe, Akzentfarbe, Wetter und JSON-Backup per Fernbedienung" role="tab" aria-selected="false">Einstellungen</button>
+          </div>
+          <p id="tv-preview-caption" class="preview-caption">Zentrierte Uhr auf #000000 OLED-Schwarz, unten das Dock mit App-Auswahl</p>
         </div>
       </div>
     </section>
 
-    <section id="galerie" class="gallery container">
-      <div class="section-head">
-        <h2>Echte TV-Screenshots</h2>
-        <p>Direkt aufgenommen auf einem Android-TV-Fernseher (1920 × 1080).</p>
-      </div>
-
-      <div class="tv-showcase">
-        <div class="tv-bezel">
-          <img id="tv-preview-img" src="assets/home-dock.png" alt="Kuro TV Launcher Startbildschirm mit Lockscreen-Uhr und schwebendem Dock" width="1920" height="1080">
+    <section id="installation" class="section container">
+      <div class="section-header">
+        <h2>Installation</h2>
+        <div class="segmented" role="tablist" aria-label="Installationsmethode">
+          <button type="button" id="tab-tv-btn" class="seg-btn is-active" role="tab" aria-selected="true" aria-controls="panel-tv" data-tab="panel-tv">Direkt am TV (Downloader)</button>
+          <button type="button" id="tab-adb-btn" class="seg-btn" role="tab" aria-selected="false" aria-controls="panel-adb" data-tab="panel-adb">Per ADB vom PC</button>
         </div>
-        <div class="tv-stand" aria-hidden="true"></div>
-      </div>
-
-      <div class="gallery-tabs" role="tablist" aria-label="Screenshot-Auswahl">
-        <button type="button" class="gallery-tab is-active" data-preview-src="assets/home-dock.png" data-preview-alt="Kuro TV Launcher Startbildschirm mit Lockscreen-Uhr und schwebendem Dock" role="tab" aria-selected="true">
-          Startbildschirm &amp; Dock
-        </button>
-        <button type="button" class="gallery-tab" data-preview-src="assets/quick-menu.png" data-preview-alt="Kuro TV Launcher Quick-Menü für HDMI, Bild, Ton, Bluetooth und Standby" role="tab" aria-selected="false">
-          Quick-Menü (D-Pad Hoch)
-        </button>
-        <button type="button" class="gallery-tab" data-preview-src="assets/settings.png" data-preview-alt="Kuro TV Launcher Einstellungsmenü per Fernbedienung bedienbar" role="tab" aria-selected="false">
-          Einstellungen
-        </button>
-      </div>
-    </section>
-
-    <section id="anleitung" class="tutorial container">
-      <div class="section-head">
-        <h2>Installation in 2 Minuten</h2>
-        <p>Wähle zwischen der direkten Installation am Fernseher oder dem Setup per ADB vom PC.</p>
-      </div>
-
-      <div class="tab-bar" role="tablist" aria-label="Installationsmethode">
-        <button type="button" id="tab-tv-btn" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-tv" data-tab="panel-tv">
-          Direkt am Fernseher (ohne PC)
-        </button>
-        <button type="button" id="tab-adb-btn" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-adb" data-tab="panel-adb">
-          Per ADB vom PC
-        </button>
       </div>
 
       <div id="panel-tv" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-tv-btn">
-        <ol class="steps-list">
-          <li>
-            <h3>1. „Downloader“-App installieren</h3>
-            <p>Öffne den Google Play Store auf deinem Android TV / Google TV und installiere die kostenlose App <strong>Downloader by AFTVnews</strong>.</p>
-          </li>
-          <li>
-            <h3>2. APK direkt laden</h3>
-            <p>Starte <em>Downloader</em> und gib folgenden Direkt-Link zum offiziellen GitHub-Release ein:</p>
-            <div class="code-box">
-              <code id="tv-url-code">https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/KuroTVLauncher-1.2.0.apk</code>
-              <button type="button" class="copy-btn" data-copy-target="tv-url-code">Kopieren</button>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-body">
+              <h3>Downloader-App aus dem Play Store installieren</h3>
+              <p>Installiere auf dem Fernseher die App <strong>Downloader by AFTVnews</strong>.</p>
             </div>
           </li>
-          <li>
-            <h3>3. Installation freigeben &amp; ausführen</h3>
-            <p>Falls Android TV danach fragt, aktiviere unter <strong>Einstellungen → Sicherheit &amp; Einschränkungen → Unbekannte Apps installieren</strong> die Freigabe für <em>Downloader</em> und bestätige die Installation von <strong>Kuro TV Launcher</strong>.</p>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-body">
+              <h3>Direkt-Link eingeben und APK laden</h3>
+              <div class="code-row">
+                <code id="tv-url-code">https://github.com/Pillepalle900/kuro-tv-launcher/releases/download/v1.2.0/KuroTVLauncher-1.2.0.apk</code>
+                <button type="button" class="copy-btn" data-copy-target="tv-url-code">Kopieren</button>
+              </div>
+            </div>
           </li>
-          <li>
-            <h3>4. HOME-Taste aktivieren (Bedienungshilfen)</h3>
-            <p>Öffne am TV <strong>Einstellungen → Geräteeinstellungen → Bedienungshilfen (Accessibility)</strong> und aktiviere den Dienst <strong>„Kuro TV Launcher HOME-Taste“</strong>. Ab sofort öffnet jeder Druck auf die HOME-Taste direkt den Kuro TV Launcher.</p>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-body">
+              <h3>Unbekannte Apps für Downloader erlauben</h3>
+              <p>Unter <strong>Einstellungen → Sicherheit → Unbekannte Apps</strong> die Quelle freigeben und die Installation bestätigen.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-body">
+              <h3>HOME-Taste über Bedienungshilfen aktivieren</h3>
+              <p>Unter <strong>Einstellungen → Geräteeinstellungen → Bedienungshilfen</strong> den Dienst <strong>Kuro TV Launcher HOME-Taste</strong> einschalten.</p>
+            </div>
           </li>
         </ol>
       </div>
 
       <div id="panel-adb" class="tab-panel" role="tabpanel" aria-labelledby="tab-adb-btn">
-        <ol class="steps-list">
-          <li>
-            <h3>1. Entwickleroptionen &amp; Debugging am TV aktivieren</h3>
-            <p>Gehe am Fernseher zu <strong>Einstellungen → Geräteeinstellungen → Über</strong> und drücke <strong>7× auf „Build“</strong>, bis die Entwickleroptionen freigeschaltet sind. Aktiviere dort <strong>USB-/Netzwerk-Debugging</strong>.</p>
-          </li>
-          <li>
-            <h3>2. Per ADB mit dem Fernseher verbinden</h3>
-            <p>Ersetze <code>&lt;TV-IP&gt;</code> durch die lokale IP-Adresse deines Fernsehers und bestätige das Pop-up am TV mit <em>„Immer von diesem Computer zulassen“</em>:</p>
-            <div class="code-box">
-              <code id="cmd-connect">adb connect &lt;TV-IP&gt;:5555</code>
-              <button type="button" class="copy-btn" data-copy-target="cmd-connect">Kopieren</button>
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-body">
+              <h3>Debugging aktivieren und per ADB verbinden</h3>
+              <p>Unter <strong>Über</strong> 7× auf <strong>Build</strong> drücken, <strong>Debugging</strong> einschalten und Pop-up am TV zulassen.</p>
+              <div class="code-row">
+                <code id="cmd-connect">adb connect &lt;TV-IP&gt;:5555</code>
+                <button type="button" class="copy-btn" data-copy-target="cmd-connect">Kopieren</button>
+              </div>
             </div>
           </li>
-          <li>
-            <h3>3. APK inklusive Laufzeit-Berechtigungen installieren</h3>
-            <div class="code-box">
-              <code id="cmd-install">adb install -r -g KuroTVLauncher-1.2.0.apk</code>
-              <button type="button" class="copy-btn" data-copy-target="cmd-install">Kopieren</button>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-body">
+              <h3>APK mit Berechtigungen installieren</h3>
+              <div class="code-row">
+                <code id="cmd-install">adb install -r -g KuroTVLauncher-1.2.0.apk</code>
+                <button type="button" class="copy-btn" data-copy-target="cmd-install">Kopieren</button>
+              </div>
             </div>
           </li>
-          <li>
-            <h3>4. Accessibility-Dienst &amp; Standard-Launcher per ADB setzen</h3>
-            <div class="code-box">
-              <code id="cmd-a11y">adb shell settings put secure enabled_accessibility_services com.kurotv.launcher/.HomeKeyService
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-body">
+              <h3>Accessibility-Dienst und Standard-Home setzen</h3>
+              <div class="code-row">
+                <code id="cmd-a11y">adb shell settings put secure enabled_accessibility_services com.kurotv.launcher/.HomeKeyService
 adb shell settings put secure accessibility_enabled 1
 adb shell cmd package set-home-activity com.kurotv.launcher/.MainActivity</code>
-              <button type="button" class="copy-btn" data-copy-target="cmd-a11y">Kopieren</button>
+                <button type="button" class="copy-btn" data-copy-target="cmd-a11y">Kopieren</button>
+              </div>
             </div>
           </li>
-          <li>
-            <h3>5. Optional: Werbe-Launcher sicher deaktivieren (reversibel)</h3>
-            <p>Deaktiviere den vorinstallierten Google-/Android-TV-Launcher nur für Benutzer 0 (Android 7–10 meist <code>com.google.android.leanbacklauncher</code>, neuere Google-TV-Geräte <code>com.google.android.apps.tv.launcherx</code>). Vorher empfiehlt sich ein Paket-Backup:</p>
-            <div class="code-box">
-              <code id="cmd-debloat">adb shell pm disable-user --user 0 com.google.android.leanbacklauncher</code>
-              <button type="button" class="copy-btn" data-copy-target="cmd-debloat">Kopieren</button>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-body">
+              <h3>Optional: Werks-Launcher für Benutzer 0 deaktivieren</h3>
+              <p>Auf Android 7–10 meist <code>com.google.android.leanbacklauncher</code>, auf Google TV <code>com.google.android.apps.tv.launcherx</code>. Rückgängig mit <code>pm enable</code>.</p>
+              <div class="code-row">
+                <code id="cmd-debloat">adb shell pm disable-user --user 0 com.google.android.leanbacklauncher</code>
+                <button type="button" class="copy-btn" data-copy-target="cmd-debloat">Kopieren</button>
+              </div>
             </div>
-            <p class="hint">Zum Rückgängigmachen genügt jederzeit: <code>adb shell pm enable &lt;paketname&gt;</code>.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section id="features" class="features container">
-      <div class="section-head">
-        <h2>Auf das Wesentliche reduziert</h2>
-        <p>Entwickelt für maximale Lesbarkeit auf OLED-Displays und flüssige 60fps-Navigation per Fernbedienung.</p>
-      </div>
-
-      <div class="features-grid">
-        <article class="feature-card">
-          <h3>iPhone-Lockscreen &amp; macOS-Dock</h3>
-          <p>Große, gestochen scharfe Uhrzeit auf echtem <code>#000000</code> OLED-Schwarz. Unten schwebt ein transluzentes Glas-Dock mit Squircle-Icons, sanfter Vergrößerung und Glow-Fokus.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Null Werbung, Null Tracking</h3>
-          <p>Keine gesponserten Film-Banner, keine Analyse-SDKs und keine Hintergrund-Telemetrie. Optionales Live-Wetter nutzt ausschließlich die anonyme Open-Meteo-API bei Aktivierung.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Quick-Menü per D-Pad Hoch</h3>
-          <p>Direktzugriff auf HDMI 1–4, Live TV, Bild- und Toneinstellungen, Bluetooth-Kopplung, WLAN-Status, RAM-Bereinigung und TV-Standby – immer einen Tastendruck entfernt.</p>
-        </article>
-        <article class="feature-card">
-          <h3>JSON-Backup &amp; Anpassung</h3>
-          <p>Dock-Apps, Reihenfolge, Icon-Größe, Squircle-Form, Akzentfarbe, HDMI-Icons im Dock und Startverhalten lassen sich per D-Pad anpassen und als JSON sichern.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="faq" class="faq container">
-      <div class="section-head">
-        <h2>Häufige Fragen</h2>
+    <section id="faq" class="section container">
+      <div class="section-header">
+        <h2>Zurücksetzen &amp; Fragen</h2>
       </div>
       <div class="faq-list">
         <details class="faq-item">
-          <summary>Wie kehre ich jederzeit zum Standard-Launcher zurück?</summary>
-          <p>Deaktiviere unter <em>Einstellungen → Bedienungshilfen</em> den Dienst „Kuro TV Launcher HOME-Taste“ und deinstalliere den Kuro TV Launcher oder setze den Standard-Launcher zurück. Falls du den alten Launcher per ADB deaktiviert hast, aktiviere ihn wieder mit <code>adb shell pm enable &lt;paketname&gt;</code>.</p>
+          <summary>Wie kehre ich zum Standard-Launcher zurück</summary>
+          <p>Schalte unter <strong>Bedienungshilfen</strong> den Dienst <em>Kuro TV Launcher HOME-Taste</em> aus und deinstalliere die App. Wurde der Standard-Launcher per ADB deaktiviert, aktiviere ihn wieder mit <code>adb shell pm enable &lt;paketname&gt;</code>.</p>
         </details>
         <details class="faq-item">
-          <summary>Wofür benötigt die App den Accessibility-Dienst?</summary>
-          <p>Viele TV-Hersteller überschreiben die HOME-Taste fest auf den Werks-Launcher. Der schlanke <code>HomeKeyService</code> fängt ausschließlich <code>KEYCODE_HOME</code> ab und verhindert, dass der alte Werbe-Launcher dazwischenfunkt – es werden keinerlei Bildschirminhalte ausgelesen (<code>canRetrieveWindowContent="false"</code>).</p>
+          <summary>Wofür wird der Accessibility-Dienst benötigt</summary>
+          <p>Viele TV-Geräte erzwingen auf der HOME-Taste den Werks-Launcher. Der Dienst fängt ausschließlich <code>KEYCODE_HOME</code> ab und liest keine Bildschirminhalte aus (<code>canRetrieveWindowContent="false"</code>).</p>
         </details>
         <details class="faq-item">
-          <summary>Wie überprüfe ich die Integrität der APK?</summary>
-          <p>Vergleiche nach dem Download die SHA-256 Prüfsumme der Datei <code>KuroTVLauncher-1.2.0.apk</code> unter Windows mit <code>Get-FileHash .\KuroTVLauncher-1.2.0.apk -Algorithm SHA256</code> oder unter Linux/macOS mit <code>sha256sum KuroTVLauncher-1.2.0.apk</code> mit dem oben angegebenen Hash.</p>
+          <summary>Wie prüfe ich die SHA-256 Prüfsumme der APK</summary>
+          <p>Windows: <code>Get-FileHash .\KuroTVLauncher-1.2.0.apk -Algorithm SHA256</code> · macOS/Linux: <code>sha256sum KuroTVLauncher-1.2.0.apk</code>. Der Wert muss exakt mit dem Hash oben übereinstimmen.</p>
         </details>
       </div>
     </section>
@@ -221,7 +189,7 @@ adb shell cmd package set-home-activity com.kurotv.launcher/.MainActivity</code>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>Kuro TV Launcher · Open Source (MIT)</span>
+      <span>Kuro TV Launcher · MIT-Lizenz</span>
       <a href="https://github.com/Pillepalle900/kuro-tv-launcher" target="_blank" rel="noopener noreferrer nofollow">Quellcode auf GitHub</a>
     </div>
   </footer>
