@@ -52,7 +52,7 @@
 
   function flashCopied(btn) {
     var original = btn.textContent;
-    btn.textContent = "Kopiert";
+    btn.textContent = "Copied";
     window.setTimeout(function () {
       btn.textContent = original;
     }, 1800);
